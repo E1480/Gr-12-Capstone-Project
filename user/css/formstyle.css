@@ -1,0 +1,152 @@
+:root{
+    --main-light: rgb(255, 255, 255);
+    --main-normal: rgba(203, 203, 203, 0.534);
+    --main-dark: rgb(128, 128, 128);
+    --main-darker: #504b38;
+    --button-color: #0384fc;
+    --button-hover: #49a7ff;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--main-normal);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container .card {
+    background-color: var(--main-light);
+    /* width: 30vw; */
+    height: auto;
+    /*  TOP LEFT    BOTTOM  RIGHT*/
+    padding: 55px 50px 90px 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container .card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.container .card h1 {
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+.container .card form {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.container .card form .userFname,
+.container .card form .userLname,
+.container .card form .middleinitial {
+    grid-column: span 1;
+}
+
+.container .card form .email,
+.container .card form .gender,
+.container .card form .password,
+.container .card form .address,
+.container .card form .phone,
+.container .card form .forSubmit {
+    grid-column: span 3;
+}
+
+
+.container .card form p, 
+.container .card form a {
+    grid-column: span 3;
+    text-align: center;
+}
+
+
+.container .card form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: transparent;
+    border: 0px;
+    border-bottom: 3px solid #ccc;
+    z-index: 1;
+}
+
+.container .card form input:focus,
+.container .card form input:hover {
+    outline: none;
+    border-bottom: 3px solid var(--main-darker);
+}
+
+.container .card form .forSubmit {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    color: white;
+    background-color: var(--button-color);
+    border: 1px solid #ccc;
+}
+
+.container .card form .forSubmit:focus,
+.container .card form .forSubmit:hover {
+    border: 1px solid var(--button-hover);
+    background-color: var(--button-hover);
+    cursor: pointer;
+}
+
+.container .card form select {
+    border: none;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: transparent;
+    border-bottom: 3px solid #ccc;
+    outline: none;
+}
+
+.logo {
+    border-radius: 50%;
+    width: 80vw;
+    height: auto;
+    display: block;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+    opacity: 0.1;
+}
+
+.container .card .login {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.close {
+    display: flex;
+    justify-content: flex-end;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 5000;
+    color: var(--main-dark);
+}
+
+.close:hover {
+    color: var(--button-hover);
+    cursor: pointer;
+}

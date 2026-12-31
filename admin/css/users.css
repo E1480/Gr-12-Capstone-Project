@@ -1,0 +1,43 @@
+@import "./index.css";
+
+iframe{
+    position: fixed;
+}   
+
+.table tbody tr td button{
+    gap: 5px;
+}
+
+
+
+iframe{
+    width: 100%;
+    height: 100%;
+}
+
+.floating-add-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 65px;
+    height: 65px;
+    background: #209cee;
+    color: #fff;
+    border-radius: 50%;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    cursor: pointer;
+    z-index: 1000;
+    transition: background 0.2s;
+    border: none;
+}
+.floating-add-btn:hover {
+    background: #1081c9;
+}
+.floating-add-btn img {
+    width: 36px;
+    height: 36px;
+}

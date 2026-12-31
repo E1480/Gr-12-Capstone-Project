@@ -1,0 +1,104 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+    display: grid;
+    justify-items: center;
+    padding: 20px;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+
+.card {
+    width: fit-content;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card .from p {
+    text-align: center;
+    justify-content: flex-start;
+}
+
+
+.card .fomr h1, .card .form h2{
+    margin: 20px;
+}
+
+iframe {
+    width: 100vw;
+    height: 25vh;
+    border: none;
+}
+
+
+.from form {
+    display: block;
+    text-align: left;
+}
+
+.from form div{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+}
+
+.from form div input{
+    margin: 10px;
+    width: 99%;
+
+}
+
+.from form input{
+    padding: 10px;
+    margin: 10px;
+    width: 100%;
+    border-radius: 10px;
+    border: solid 1px;
+}
+
+.from form textarea{
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    resize: none;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+
+
+
+.Phone p{
+    margin: 20px;
+    
+}
+
+.Phone img{
+    width: 200px;
+    height: auto;
+    border-radius: 100%;
+}
+.Location p{
+    margin: 20px;
+}
+
+.Location img{
+    width: 200px;
+    height: auto;
+    border-radius: 100%;
+
+}
+
+.submitbtn:hover{
+    cursor: pointer;
+}

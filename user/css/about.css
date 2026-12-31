@@ -1,0 +1,111 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.card {
+    width: fit-content;
+    justify-content: center;
+    /* align-items: center; */
+    text-align: center;
+    width: 90vw;
+    height: auto;
+    padding: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+iframe{
+    width: 100vw;
+    height: 25vh;
+    border: none;
+}
+
+
+.card .left img{
+    width: auto;
+    height: 50vh;
+}
+
+.card .right {
+    text-align: start;
+    align-items: left;
+    align-content: left;
+}
+
+/* .socials ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+} */
+
+.socials{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.socials ul li {
+    list-style: none;
+    display: inline;
+    align-items: center;
+}
+
+.socials ul li img{
+    width: 45px;
+    margin: 5px;
+}
+
+.fb{
+    animation: fbReverse 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: backwards;
+}
+
+.fb:hover{
+    cursor: pointer;
+    animation: fbChange 0.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+@keyframes fbReverse {
+    from {filter: invert(10%) sepia(94%) saturate(4643%) hue-rotate(248deg) brightness(92%) contrast(152%);}
+    to {filter: none;}
+}
+
+@keyframes fbChange {
+    from {filter: none;}
+    to {filter: invert(10%) sepia(94%) saturate(4643%) hue-rotate(248deg) brightness(92%) contrast(152%);}
+}
+
+.ins{
+    animation: insReverse 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: backwards;
+}
+
+.ins:hover{
+    cursor: pointer;
+    animation: insChange 0.5s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+
+@keyframes insChange {
+    from {filter: none;}
+    to {filter: invert(31%) sepia(70%) saturate(4862%) hue-rotate(317deg) brightness(90%) contrast(91%);}
+    
+}
+
+@keyframes insReverse {
+    from {filter: invert(31%) sepia(70%) saturate(4862%) hue-rotate(317deg) brightness(90%) contrast(91%);}
+    to {filter: none;}
+}
+

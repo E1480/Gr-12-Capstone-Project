@@ -1,0 +1,121 @@
+@import "./index.css";
+
+html{
+    overflow: hidden;
+}
+
+body {
+    font-family: Arial, sans-serif !important;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+    overflow-y: hidden; /* Hide vertical scrollbar */
+    overflow-x: hidden; /* Hide horizontal scrollbar */
+}
+
+h1{
+    font-size: 2.5rem !important;
+    font-weight: bold !important;
+    color:rgb(255, 255, 255) !important;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.name-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 4px;
+}
+
+.user-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ecf0f1;
+    letter-spacing: 0.5px;
+}
+
+.user-type {
+    font-size: 1rem;
+    color: #bdc3c7;
+    background: #22313a;
+    padding: 2px 10px;
+    border-radius: 12px;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.left {
+    width: 250px;
+    background-color:  #004181;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    /* border-top-right-radius: 5px 5px;
+    border-bottom-right-radius: 5px 5px; */
+}
+.left img.Logo {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    display: block;
+    flex-shrink: 0;
+}
+.left h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.left ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+.left ul li {
+    margin: 10px 0;
+    text-align: center;
+}
+.left ul li a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: left;
+    /* transition: background-color 0.3s ease; */
+}
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 20px; */
+}
+.right{
+    width: 100%;
+    height: 100vh;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+hr{
+    width: 100%;
+    height: 1px;
+}
+
+iframe{
+    border: 0;
+    width: 100%;
+    height: 100vh;
+}
